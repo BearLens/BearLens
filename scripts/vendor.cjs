@@ -1,0 +1,5 @@
+const fs = require('node:fs')
+const source = fs.readFileSync(require.resolve('qrcode-generator'), 'utf8')
+const start = source.indexOf('(function (factory)')
+if (start < 1) throw Error('Unexpected QR module format')
+fs.writeFileSync('dist/vendor/qrcode.js', source.slice(0, start) + 'export default qrcode;\n')
