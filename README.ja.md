@@ -1,23 +1,27 @@
-# <img src="dist/bearlens.png" width="36" alt="" align="center"> BearLens · こぐまレンズ
+# <img src="dist/brand-ja.webp" alt="BearLens · こぐまレンズ" width="200">
 
 [English](README.md) | [简体中文](README.zh-Hans.md) | [繁體中文](README.zh-Hant.md) | 日本語 | [한국어](README.ko.md)
 
 こぐまレンズは、普段の AI の使い方からあなたのタイプを見つける、約3分の性格診断です。日常の場面を描いた20問に答えると、16人のキャラクターのうち誰に一番似ているかがわかり、意外な一面も見えてきます。
 
-> 午後が締め切りの資料が、AI のおかげで朝9時に完成。みんなで早く帰れるようにコツを披露する？ それとも、そっと見直して送信ボタンは定時まで待機？
+## オンラインで試す
 
-**[診断を始める →](https://bearlens.github.io/BearLens/?q=ja)** · [「AI分身のマネージャー」のポスター見本](docs/TWIN-ja.png)
+**[診断を始める →](https://bearlens.github.io/BearLens/?q=ja)**
 
-回答はお使いのブラウザーにのみ保存されます。結果は PNG 形式のポスターにして、保存したり友達にシェアしたりできます。登録や API キーは不要です。
+回答はお使いのブラウザーにのみ保存されます。登録や API キーは不要です。
 
-## ローカルで試す
+## ローカルで実行する
 
-リポジトリのルートで次のコマンドを実行し、[127.0.0.1:8000](http://127.0.0.1:8000/) を開きます。
+Git と Python 3 をインストールし、ターミナルで次のコマンドを実行します。
 
 ```sh
+git clone https://github.com/BearLens/BearLens.git
+cd BearLens
 python3 -m http.server 8000 --bind 127.0.0.1 --directory dist
 ```
 
+ブラウザーで [http://127.0.0.1:8000/](http://127.0.0.1:8000/) を開きます。ビルドは不要です。
+
 ---
 
-[開発ガイド（簡体字中国語）](docs/DEVELOPMENT.md) · [変更履歴（簡体字中国語）](docs/CHANGELOG.md) · [Apache-2.0](LICENSE)
+[Developer guide](docs/DEVELOPMENT.en.md) · [Changelog](docs/CHANGELOG.en.md) · [Apache-2.0 license](LICENSE)
