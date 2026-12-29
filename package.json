@@ -1,0 +1,28 @@
+{
+  "name": "bearlens",
+  "version": "1.0.0",
+  "private": true,
+  "description": "BearLens 小熊透镜 · 在 AI 时代，发现你的隐藏人格",
+  "scripts": {
+    "test": "node scripts/checks.cjs",
+    "test:layout": "node scripts/measure.cjs",
+    "test:posters": "node scripts/checks.cjs --posters",
+    "test:qr": "node scripts/readcode.cjs",
+    "test:all": "npm test && npm run test:layout && npm run test:posters && npm run test:qr && npm run test:browser",
+    "logo": "node scripts/artwork.cjs --logo-only",
+    "artwork": "node scripts/artwork.cjs",
+    "test:browser": "node scripts/browser.cjs",
+    "vendor": "node scripts/vendor.cjs",
+    "example": "npm run test:posters && node scripts/examples.cjs"
+  },
+  "devDependencies": {
+    "@napi-rs/canvas": "0.1.100",
+    "jsqr": "1.4.0",
+    "playwright": "1.56.1",
+    "qrcode-generator": "1.4.4"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=22.13.0"
+  }
+}
